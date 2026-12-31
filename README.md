@@ -1,5 +1,7 @@
 # runnerID
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-runnerid-runnerid-mcp-fc74f308/badge.svg)](https://www.tensorblock.co/mcp/servers/github-runnerid-runnerid-mcp-fc74f308)
+
 Cross-platform agent identity for AI agents.
 
 runnerID by Torchrunner is a login service for AI browser agents. It logs your agent into websites, handles the verification code, keeps the session between runs, and asks you before anything risky. When your agent gets stuck on a step, it can hand that step to runnerID to finish.
